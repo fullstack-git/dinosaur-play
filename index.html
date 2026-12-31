@@ -1,6 +1,36 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>我的恐龙家园</title>
-<style>body{margin:0;background:#1e3933;display:grid;place-items:center;height:100dvh}canvas{width:min(100vw,51.31dvh);touch-action:none}</style>
-<canvas width="780" height="1520"></canvas><script src="game.js"></script></html>
-
+<link rel="icon" href="data:,">
+<link rel="preload" as="image" href="./bay/cove.7d012f8c6057.webp">
+<link rel="preload" as="image" href="./bay/badge.dd8737448a7e.webp">
+<link rel="preload" as="image" href="./bay/hatchling.4a16407ce77a.webp">
+<style>
+body{margin:0;background:#1e3933;color:#fff5d9;display:grid;place-items:center;
+height:100vh;height:100dvh;overflow:hidden;overscroll-behavior:none;box-sizing:border-box;
+padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+grid-template:100% / 100%;font:16px system-ui}
+canvas{display:block;width:100%;max-width:51.31578vh;touch-action:none;user-select:none}
+@supports (height:100dvh){
+canvas{max-width:calc((100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))*390/760)}
+}
+#boot{position:fixed;text-align:center}
+button{border:0;border-radius:24px;background:#f0b854;padding:12px 24px}
+</style></head>
+<body><canvas width="780" height="1520"></canvas>
+<div id="boot"><p>正在前往恐龙家园…</p><button hidden onclick="location.reload()">重新加载</button></div>
+<script>
+setTimeout(bootError,30000)
+function bootError(){
+ const boot=document.getElementById('boot')
+ if(boot){
+   boot.querySelector('p').textContent='启动失败，请检查网络和浏览器存储权限'
+   boot.querySelector('button').hidden=false
+ }
+}
+window.addEventListener('error',bootError)
+window.addEventListener('unhandledrejection',bootError)
+</script>
+<script src="./game.js?v=1ad8d8a22c15" onerror="bootError()"></script></body></html>
