@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 100 100" class="dino" role="img" aria-label="南方巨兽龙">
+    <g stroke="#203d46" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="#ab8be6">
+      <path class="leg far" fill="#694a9f"
+      d="M46 61q-6 11 1 25h15q2-6-6-8l4-16Z"/>
+      <g class="breath">
+        <path d="M53 60Q29 65 3 42Q7 69 43 70Z" fill="#694a9f"/>
+        <path fill="#ff9d82" d="M25 55L31 37L40 44L41 27L50 35L55 17L67 29L55 54Z"/>
+        <path d="M23 61Q22 46 43 44L59 33L74 48Q77 77 49 77Q27 77 23 61Z"/>
+        <path fill="#fff1bc" stroke="none" d="M32 68Q57 72 66 47Q84 74 49 76Q37 75 32 68"/>
+        <path fill="#694a9f" stroke="none" d="M30 49L36 59L38 46M41 45L49 56L49 41"/>
+        <path d="M57 58l5 6 8-5" fill="none" stroke-width="5"/>
+        <g class="head">
+          <path d="M50 47L56 24Q67 15 81 26L98 34L94 50L62 55Z"/>
+          <path fill="white" stroke-width="1" d="M78 42l4 7 4-7 4 5 3-6"/>
+          <circle cx="68" cy="33" r="8" fill="#fff" stroke-width="1.7"/>
+          <circle cx="70" cy="33" r="4.8" fill="#173848" stroke="none"/>
+          <circle cx="71" cy="31" r="1.7" fill="white" stroke="none"/>
+          <circle cx="90" cy="36" r="1.6" fill="#173848" stroke="none"/>
+          <path d="M77 41Q86 45 95 40" fill="none"/>
+        </g>
+      </g>
+      <path class="leg " fill="#ab8be6"
+      d="M36 61q-6 11 1 25h15q2-6-6-8l4-16Z"/>
+    </g>
+  </svg>

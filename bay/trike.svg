@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 100 100" class="dino" role="img" aria-label="三角龙">
+    <g stroke="#203d46" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="#38b797">
+      <path class="leg far" fill="#197869"
+      d="M39 61q-6 11 1 25h15q2-6-6-8l4-16Z"/><path class="leg far" fill="#197869"
+      d="M69 61q-6 11 1 25h15q2-6-6-8l4-16Z"/>
+      <g class="breath">
+        <path d="M53 60Q29 65 3 42Q7 69 43 70Z" fill="#197869"/>
+        <path fill="#197869" d="M67 65Q38 62 43 41Q36 20 56 23Q69 11 76 33Z"/>
+      <path fill="#ffbf51" d="M51 34L46 15L60 30M43 46L31 34L47 37"/>
+        <path d="M23 61Q22 46 43 44L59 33L74 48Q77 77 49 77Q27 77 23 61Z"/>
+        <path fill="#fff1bc" stroke="none" d="M32 68Q57 72 66 47Q84 74 49 76Q37 75 32 68"/>
+        <path fill="#197869" stroke="none" d="M30 49L36 59L38 46M41 45L49 56L49 41"/>
+        
+        <g class="head">
+          <path d="M59 49Q51 30 70 29Q84 28 85 43L96 48Q99 62 83 66L66 64Z"/>
+          <path fill="#fff2c9" d="M64 34L77 12L75 34M85 43L94 32L92 47"/>
+          <circle cx="68" cy="46" r="8" fill="#fff" stroke-width="1.7"/>
+          <circle cx="70" cy="46" r="4.8" fill="#173848" stroke="none"/>
+          <circle cx="71" cy="44" r="1.7" fill="white" stroke="none"/>
+          <circle cx="90" cy="51" r="1.6" fill="#173848" stroke="none"/>
+          <path d="M78 56Q84 61 95 57" fill="none"/>
+        </g>
+      </g>
+      <path class="leg " fill="#38b797"
+      d="M29 61q-6 11 1 25h15q2-6-6-8l4-16Z"/><path class="leg " fill="#38b797"
+      d="M59 61q-6 11 1 25h15q2-6-6-8l4-16Z"/>
+    </g>
+  </svg>
